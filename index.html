@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Life Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section id="greeting">
+      <p id="time"></p>
+      <p id="date"></p>
+      <h1 id="greeting-text"></h1>
+    </section>
+    <section id="timer">
+      <div id="timer-display">25:00</div>
+      <button id="btn-start">Start</button>
+      <button id="btn-stop">Stop</button>
+      <button id="btn-reset">Reset</button>
+    </section>
+    <section id="todo">
+      <input id="todo-input" type="text" placeholder="Enter a new task" />
+      <button id="todo-add-btn">Add</button>
+      <span id="todo-error"></span>
+      <ul id="todo-list"></ul>
+    </section>
+    <section id="quick-links">
+      <input id="link-label-input" type="text" placeholder="Link label" />
+      <span id="link-label-error"></span>
+      <input id="link-url-input" type="text" placeholder="https://example.com" />
+      <span id="link-url-error"></span>
+      <button id="link-add-btn">Add Link</button>
+      <div id="links-container"></div>
+    </section>
+    <script src="js/app.js"></script>
+  </body>
+</html>
